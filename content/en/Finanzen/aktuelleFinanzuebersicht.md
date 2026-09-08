@@ -1,5 +1,5 @@
 {
-    "date": "2026-07-01T08:03:05+01:00",
+    "date": "2026-09-08T19:22:28+01:00",
     "draft": false,
     "title": "Aktuelle Finanzübersicht",
     "author": "WvS",
@@ -123,6 +123,7 @@ Die in rot gezeigten Unkosten setzen sich hauptsächlich aus laufenden Kosten wi
     });
   });
 </script>
+
 
 
 
