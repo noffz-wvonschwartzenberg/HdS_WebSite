@@ -62,7 +62,7 @@ Auch das Team in Kamerun arbeitet ehrenamtlich.
 </div>
 <input type="checkbox" id="expand-image3" />
 <label for="expand-image3">
-  <img class="img-centered" src="/img/Finanzen/AktuelleFinanzuebersicht/PatenschaftenHistorisch.png#imagemd" alt="Patenschaftsbeiträge seit Vereinsgründung" />
+  <img class="img-centered" src="/img/Finanzen/AktuelleFinanzuebersicht/PatenschaftenHistorisch.png" alt="Patenschaftsbeiträge seit Vereinsgründung" />
 </label>
 <div>
 </div>
