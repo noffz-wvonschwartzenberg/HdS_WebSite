@@ -60,16 +60,18 @@ Auch das Team in Kamerun arbeitet ehrenamtlich.
   <img class="img-centered" src="/img/Finanzen/AktuelleFinanzuebersicht/MitgliedsbeiträgeHistorisch.png#imagemd" alt="Mitgliedsbeiträge seit Vereinsgründung" />
 </label>
 </div>
+<div>
 <input type="checkbox" id="expand-image3" />
 <label for="expand-image3">
-  <img class="img-centered" src="/img/Finanzen/AktuelleFinanzuebersicht/PatenschaftenHistorisch.png" alt="Patenschaftsbeiträge seit Vereinsgründung" />
+  <img class="img-centered" src="/img/Finanzen/AktuelleFinanzuebersicht/PatenschaftenHistorisch.png#imagemd" alt="Patenschaftsbeiträge seit Vereinsgründung" />
 </label>
-<div>
 </div>
+<div>
 <input type="checkbox" id="expand-image4" />
 <label for="expand-image4">
   <img class="img-centered" src="/img/Finanzen/AktuelleFinanzuebersicht/SpendenHistorisch.png#imagemd" alt="Spenden seit Vereinsgründung" />
 </label>
+</div>
 <div class="img-caption">Gesamtertrag seit Vereinsgründung</div>
 <!-- <p class="img-caption">Gesamtertrag seit Vereinsgründung</p> -->
 
